@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  text-align: center;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 2rem 3rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  margin-bottom: 40px;
+  z-index: 2;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.5rem;
+  background: #ff4081;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+/* Transition on hover */
+.btn:hover {
+  background: #e91e63;
+  transform: scale(1.1);
+}
+
+/* Crown bounce animation */
+.crown {
+  position: absolute;
+  top: 5%;
+  left: 10%;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+/* Balloons floating animation */
+.balloon {
+  position: absolute;
+  bottom: -200px;
+  width: 80px;
+  animation: floatUp 8s infinite ease-in;
+}
+
+.balloon1 { left: 15%; animation-delay: 0s; }
+.balloon2 { left: 45%; animation-delay: 2s; }
+.balloon3 { left: 75%; animation-delay: 4s; }
+
+@keyframes floatUp {
+  0%   { transform: translateY(0); opacity: 0; }
+  20%  { opacity: 1; }
+  100% { transform: translateY(-120vh); opacity: 0; }
+}
+
+/* Envelope hover pulse */
+.envelope {
+  width: 120px;
+  position: absolute;
+  right: 10%;
+  bottom: 10%;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.envelope:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 10px rgba(0,0,0,0.4));
+}
+
+/* Star twinkle */
+.star {
+  width: 100px;
+  position: absolute;
+  right: 15%;
+  top: 10%;
+  animation: pulseStar 3s infinite alternate;
+}
+
+@keyframes pulseStar {
+  0%   { transform: scale(1) rotate(0deg); opacity: 0.8; }
+  100% { transform: scale(1.3) rotate(20deg); opacity: 1; }
+}
